@@ -1,0 +1,16 @@
+.dark {
+  background: black;
+  color: white;
+}
+
+.light {
+  color: black;
+  background: white;
+}
+
+body {
+  margin: 0;
+}
+.container {
+  height: 100vh;
+}
